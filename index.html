@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="kk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Еламан & Алтынай — Шақыру</title>
+  <meta name="description" content="Еламан & Алтынайдың үйлену тойына шақыру — 07.11.2025, 17:00, Осиё мейрамханасы" />
+  <style>
+    :root{
+      --bg:#ffffff;
+      --gold:#b78b36;
+      --muted:#666;
+      font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    body{margin:0;background:var(--bg);color:#111}
+    .wrap{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:32px}
+    .card{max-width:800px;width:100%;background:white;border-radius:16px;padding:36px;box-shadow:0 6px 20px rgba(0,0,0,0.08)}
+    .monogram{width:72px;height:72px;border-radius:12px;border:2px solid var(--gold);display:flex;align-items:center;justify-content:center;color:var(--gold);font-weight:700}
+    h1{margin:12px 0 6px;font-size:28px;letter-spacing:1px}
+    .sub{color:var(--muted)}
+    .info{display:flex;flex-wrap:wrap;gap:12px;margin-top:16px}
+    .chip{padding:12px 16px;border-radius:10px;background:rgba(183,139,54,0.06);border:1px solid rgba(183,139,54,0.15)}
+    .divider{height:1px;background:#eee;margin:22px 0}
+    .text{font-size:16px;line-height:1.6}
+    .btn{background:var(--gold);color:white;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:600}
+    .small{font-size:13px;color:var(--muted)}
+    .countdown{display:flex;gap:12px;margin-top:14px}
+    .count-item{background:#fff;border:1px solid rgba(0,0,0,0.05);padding:8px 12px;border-radius:8px;text-align:center}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <article class="card">
+      <header style="display:flex;align-items:center;gap:16px;">
+        <div class="monogram">E & A</div>
+        <div>
+          <h1>Еламан & Алтынай</h1>
+          <p class="sub">07.11.2025 — сағат 17:00 · Осиё мейрамханасы, Шыназ ауданы</p>
+        </div>
+      </header>
+
+      <section class="info">
+        <div class="chip"><b>Күні & Уақыты</b><br>07.11.2025 — 17:00</div>
+        <div class="chip"><b>Мекенжай</b><br>Осиё мейрамханасы, Шыназ ауданы</div>
+        <div class="chip"><b>Той иелері</b><br>Шермухаммедова Бутакуз</div>
+      </section>
+
+      <div class="divider"></div>
+
+      <p class="text">
+        <strong>Құрметті қонақтар! 💫</strong><br>
+        Балаларымыз Еламан мен Алтынайдың үйлену тойына арналған шақыртуды төмендегі сілтеме арқылы көре аласыздар.
+        Шақыруды көру үшін сілтемені басып, төмен қарай жылжытыңыз.
+      </p>
+
+      <div style="margin-top:18px;display:flex;gap:12px;align-items:center;flex-wrap:wrap">
+        <a class="btn" href="#details" onclick="document.getElementById('details').scrollIntoView({behavior:'smooth'})">Шақыруды көру</a>
+        <a class="small" id="wa-link" href="#" title="WhatsApp-та бөлісу">WhatsApp арқылы бөлісу</a>
+      </div>
+
+      <div class="divider"></div>
+
+      <div id="details">
+        <h2 style="margin:0 0 10px">Басты ақпарат</h2>
+        <p class="text">
+          Тойға келуіңізді қуанышпен күтеміз. Белгілі себептермен қатыса алмайтын болсаңыз, алдын ала хабарласуыңызды өтінеміз.
+        </p>
+
+        <div class="countdown">
+          <div class="count-item"><div class="num" id="days">--</div><div class="small">Күн</div></div>
+          <div class="count-item"><div class="num" id="hours">--</div><div class="small">Сағат</div></div>
+          <div class="count-item"><div class="num" id="minutes">--</div><div class="small">Минут</div></div>
+          <div class="count-item"><div class="num" id="seconds">--</div><div class="small">Сек</div></div>
+        </div>
+
+        <p class="small" style="margin-top:16px"><strong>Құрметпен,</strong> Шермухаммедова Бутакуз ✨</p>
+      </div>
+
+      <footer style="margin-top:24px">
+        <p class="small">QR немесе сілтеме арқылы бөлісе аласыз</p>
+        <p class="small">© 2025</p>
+      </footer>
+    </article>
+  </div>
+</body>
+</html>
